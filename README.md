@@ -22,12 +22,14 @@ herdr 0.9.0+, Python 3 y git, en macOS o Linux.
 ## Instalar
 
 ```sh
-herdr plugin install luisMakesIt/herdr-project-colors
+herdr plugin install luisMakesIt/herdr-project-colors --ref v0.2.0
 herdr plugin action invoke luismakesit.project-colors.restart
 ```
 
 herdr solo ejecuta el hook de arranque al iniciar el servidor; `restart` lo
-arranca ahora. Para desarrollo local: `herdr plugin link <ruta>`.
+arranca ahora. Sin `--ref` se instala el último commit de `main`, que puede ir
+por delante del último [release](https://github.com/luisMakesIt/herdr-project-colors/releases).
+Para desarrollo local: `herdr plugin link <ruta>`.
 
 ## Tokens
 
