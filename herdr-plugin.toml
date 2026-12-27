@@ -1,0 +1,27 @@
+# Herdr Project Colors plugin manifest.
+
+id = "project-colors"
+name = "Project Colors"
+version = "0.1.0"
+min_herdr_version = "0.9.0"
+description = "Groups the agents panel by project with a stable color per project ($project, $project_color, $project_name tokens)"
+platforms = ["linux", "macos"]
+
+# The process detaches itself and keeps polling.
+[[startup]]
+platforms = ["linux", "macos"]
+command = ["./herdr-project-colors"]
+
+[[actions]]
+id = "restart"
+title = "Project Colors: restart"
+description = "Start a fresh Project Colors in place of the running one"
+contexts = ["global"]
+command = ["./herdr-project-colors", "restart"]
+
+[[actions]]
+id = "stop"
+title = "Project Colors: stop"
+description = "Stop Project Colors and clear its tokens"
+contexts = ["global"]
+command = ["./herdr-project-colors", "stop"]
