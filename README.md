@@ -90,3 +90,7 @@ y el log en `plugin.log` del mismo directorio.
 - `herdr plugin action invoke project-colors.restart`
 - `herdr plugin action invoke project-colors.stop` (borra los tokens)
 - `./herdr-project-colors once` imprime el mapeo pane → proyecto
+
+## Licencia
+
+MIT. Ver [LICENSE](LICENSE).
