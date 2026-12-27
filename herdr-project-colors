@@ -32,7 +32,7 @@ import subprocess
 import sys
 import time
 
-SOURCE = "project-colors"
+SOURCE = "luismakesit.project-colors"
 POLL_S = 2.0
 TTL_MS = 15000          # tokens fade if the plugin dies
 REFRESH_S = 8.0         # re-report before the TTL runs out

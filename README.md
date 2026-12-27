@@ -23,7 +23,7 @@ herdr 0.9.0+, Python 3 y git, en macOS o Linux.
 
 ```sh
 herdr plugin install luisMakesIt/herdr-project-colors
-herdr plugin action invoke project-colors.restart
+herdr plugin action invoke luismakesit.project-colors.restart
 ```
 
 herdr solo ejecuta el hook de arranque al iniciar el servidor; `restart` lo
@@ -75,7 +75,7 @@ Luego `herdr server reload-config`.
 
 ## Fijar colores de proyecto
 
-`~/.config/herdr/plugins/config/project-colors/colors.json`:
+`~/.config/herdr/plugins/config/luismakesit.project-colors/colors.json`:
 
 ```json
 { "fresh": "🟩", "app-inventario": "🟥" }
@@ -87,8 +87,8 @@ y el log en `plugin.log` del mismo directorio.
 
 ## Acciones
 
-- `herdr plugin action invoke project-colors.restart`
-- `herdr plugin action invoke project-colors.stop` (borra los tokens)
+- `herdr plugin action invoke luismakesit.project-colors.restart`
+- `herdr plugin action invoke luismakesit.project-colors.stop` (borra los tokens)
 - `./herdr-project-colors once` imprime el mapeo pane → proyecto
 
 ## Licencia

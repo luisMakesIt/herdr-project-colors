@@ -1,8 +1,8 @@
 # Herdr Project Colors plugin manifest.
 
-id = "project-colors"
+id = "luismakesit.project-colors"
 name = "Project Colors"
-version = "0.1.0"
+version = "0.2.0"
 min_herdr_version = "0.9.0"
 description = "Groups the agents panel by project with a stable color per project ($project, $project_color, $project_name tokens)"
 platforms = ["linux", "macos"]
